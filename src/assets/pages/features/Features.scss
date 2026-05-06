@@ -1,0 +1,25 @@
+#features {
+    text-align: center;
+    background: #f5f5f5;
+}
+.features {
+
+    &__title {
+        text-transform: uppercase;
+        margin-top: 50px;
+        margin-bottom: 100px;
+        position: relative;
+    }
+
+    &__title:after {
+        content: "";
+        background-color: blue;
+        height: 5px;
+        width: 50px;
+        position: absolute;
+        left: 40%;
+        bottom: 0;
+        margin-left: 110px;
+    }
+
+}

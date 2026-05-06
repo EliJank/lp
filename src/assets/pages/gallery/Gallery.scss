@@ -1,0 +1,25 @@
+.gallery {
+  margin-top: 50px;
+
+  &__text {
+    text-align: center;
+  }
+
+  &__text h1 {
+    text-transform: uppercase;
+  }
+
+  &__photo {
+    width: 500px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.gallery img {
+  width: 150px;
+  height: 150px;
+  background-size: cover;
+}

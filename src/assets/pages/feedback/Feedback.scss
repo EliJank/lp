@@ -1,0 +1,23 @@
+.feedback h1 {
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 35px;
+}
+
+.feedback-card {
+    display: flex;
+  flex-direction: row;
+  width: 1200px;
+  height: 400px;
+  margin-left: 80px;
+
+}
+
+.feedback-one {
+width: 200px;
+height: 200px;
+margin-top: 5px;
+display: flex;
+flex-direction: column;
+}

@@ -1,0 +1,216 @@
+{
+  "navigation": {
+    "title": "React landing page",
+    "navigationItems": [
+      "features",
+      "about",
+      "services",
+      "gallery",
+      "testimonials",
+      "team",
+      "contact"
+    ]
+  },
+  "header": {
+    "title": "we are landing page",
+    "subtitle": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai.",
+    "buttonText": "learn more"
+  },
+  "features": {
+    "title": "features",
+    "featuresItems": [
+      {
+        "icon": "BsChatRightFill",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      },
+      {
+        "icon": "BsVolumeUp",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      },
+      {
+        "icon": "BsPeopleFill",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      },
+      {
+        "icon": "BsWrench",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      }
+    ]
+  },
+  "about": {
+    "title": "about us",
+    "description": "Modulinė sistema, leidžianti lengvai plėsti funkcionalumą ir prisitaikyti prie skirtingų poreikių. Optimizuota našumui, su aiškia architektūra ir greitu įkėlimu.",
+    "whyUsTitle": "Why choose us?",
+    "whyUsItems": [
+      "why choose us?",
+      "why choose us?",
+      "why choose us?",
+      "why choose us?",
+      "why choose us?",
+      "why choose us?",
+      "why choose us?",
+      "why choose us?"
+    ]
+  },
+  "services": {
+    "title": "our services",
+    "description": "Smart solutions built for speed, quality, and growth",
+    "serviceItems": [
+      {
+        "icon": "BsCupHot",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      },
+      {
+        "icon": "BsCupHot",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      },
+      {
+        "icon": "BsCupHot",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      },
+      {
+        "icon": "BsCupHot",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      },
+      {
+        "icon": "BsCupHot",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      },
+      {
+        "icon": "BsCupHot",
+        "title": "lorem",
+        "text": "Sukurta tam, kad veiktų – ne tam, kad atrodytų sudėtingai"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "gallery",
+    "description": "A glimpse of what we create",
+    "images": [
+      {
+        "title": "happy",
+        "url": "./public/portfolio/01-small.jpg"
+      },
+      {
+        "title": "happy",
+        "url": "./public/portfolio/01-small.jpg"
+      },
+      {
+        "title": "happy",
+        "url": "./public/portfolio/01-small.jpg"
+      },
+      {
+        "title": "happy",
+        "url": "./public/portfolio/01-small.jpg"
+      },
+      {
+        "title": "happy",
+        "url": "./public/portfolio/01-small.jpg"
+      },
+      {
+        "title": "happy",
+        "url": "./public/portfolio/01-small.jpg"
+      },
+      {
+        "title": "happy",
+        "url": "./public/portfolio/01-small.jpg"
+      },
+      {
+        "title": "happy",
+        "url": "./public/portfolio/01-small.jpg"
+      },
+      {
+        "title": "happy",
+        "url": "./public/portfolio/01-small.jpg"
+      }
+    ]
+  },
+  "feedback": {
+    "title": "what our cliets say",
+    "feedbacks": [
+      {
+        "client": "Tomas",
+        "feedBack": "Greita, paprasta ir veikia be priekaištų",
+        "url": "./testimonials/01.jpg"
+      },
+      {
+        "client": "Tomas",
+        "feedBack": "Greita, paprasta ir veikia be priekaištų",
+        "url": "./testimonials/01.jpg"
+      },
+      {
+        "client": "Tomas",
+        "feedBack": "Greita, paprasta ir veikia be priekaištų",
+        "url": "./testimonials/01.jpg"
+      },
+      {
+        "client": "Tomas",
+        "feedBack": "Greita, paprasta ir veikia be priekaištų",
+        "url": "./testimonials/01.jpg"
+      }
+    ]
+  },
+  "team": {
+    "title": "meet the team",
+    "description": "small team focused on building real value.",
+    "members": [
+      {
+        "name": "John Doe",
+        "role": "director",
+        "url": "./team/01.jpg"
+      },
+      {
+        "name": "John Doe",
+        "role": "designer",
+        "url": "./team/01.jpg"
+      },
+      {
+        "name": "John Doe",
+        "role": "manager",
+        "url": "./team/01.jpg"
+      },
+      {
+        "name": "John Doe",
+        "role": "IT specialist",
+        "url": "./team/01.jpg"
+      }
+    ]
+  },
+  "contacts": {
+    "title": "get in touch",
+    "description": "Get in touch — we’re ready to help.",
+    "form": {},
+    "contactInfo": {
+      "title": "contact info",
+      "address": "vilnius g. 5",
+      "phone": "+370555664444",
+      "email": "random@random.lt"
+    },
+    "socialIcons": [
+      {
+        "icon": "icon_name_here",
+        "url": "url_here"
+      },
+      {
+        "icon": "icon_name_here",
+        "url": "url_here"
+      },
+      {
+        "icon": "icon_name_here",
+        "url": "url_here"
+      }
+    ]
+  },
+  "footer": {
+    "title": "copyright by me"
+  }
+}
